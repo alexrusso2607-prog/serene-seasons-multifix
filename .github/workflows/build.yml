@@ -9,7 +9,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - run: bash gradlew build -Pmod_version=0.1.0
+      - run: git tag v0.1
+      - run: bash gradlew build
       - uses: actions/upload-artifact@v4
         with:
           name: mod
